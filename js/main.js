@@ -1,30 +1,35 @@
 (function () {
-  const nav = document.getElementById("site-nav");
-  const toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  var toggle = document.querySelector(".nav-toggle");
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
-      const open = !nav.classList.contains("open");
+      var open = !nav.classList.contains("open");
       nav.classList.toggle("open", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.setAttribute("aria-label", open ? "關閉選單" : "開啟選單");
+      if (document.documentElement.lang === "en") {
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
     });
   }
 
-  const listEl = document.getElementById("store-list");
+  var listEl = document.getElementById("store-list");
   if (!listEl) return;
 
-  const regionLabels = { hki: "港島", kln: "九龍", nt: "新界" };
-  const params = new URLSearchParams(location.search);
-  let region = params.get("region") || "all";
-  let facilities = new Set();
-  if (params.get("facility")) {
-    params.get("facility").split(",").forEach(function (f) {
-      if (f) facilities.add(f);
-    });
-  }
-  let query = params.get("q") || "";
+  var lang = listEl.getAttribute("data-lang") || "zh";
+  var prefix = listEl.getAttribute("data-prefix") || "../store/";
+  var labels = lang === "en"
+    ? { hki: "Hong Kong Island", kln: "Kowloon", nt: "New Territories", maze: "JPG Maze", party: "Party", today: "Today", hours: "Opening hours", call: "Call", map: "Map", detail: "Details", shown: "Showing", of: "of", empty: "No branches match. Try another word or filter.", fail: "The branch list could not be loaded." }
+    : { hki: "港島", kln: "九龍", nt: "新界", maze: "彈跳迷宮", party: "派對", today: "今日", hours: "營業時間", call: "致電", map: "地圖", detail: "分店詳情", shown: "顯示", of: "共", empty: "搵唔到符合條件嘅分店，試下改搜尋字或篩選。", fail: "分店資料暫時載入唔到。" };
 
-  const search = document.getElementById("store-q");
+  var params = new URLSearchParams(location.search);
+  var region = params.get("region") || "all";
+  var facilities = new Set();
+  if (params.get("facility")) {
+    params.get("facility").split(",").forEach(function (f) { if (f) facilities.add(f); });
+  }
+  var query = params.get("q") || "";
+  var search = document.getElementById("store-q");
   if (search && query) search.value = query;
 
   document.querySelectorAll("[data-region]").forEach(function (btn) {
@@ -38,7 +43,7 @@
     });
   });
   document.querySelectorAll("[data-facility]").forEach(function (btn) {
-    const key = btn.getAttribute("data-facility");
+    var key = btn.getAttribute("data-facility");
     btn.setAttribute("aria-pressed", facilities.has(key) ? "true" : "false");
     btn.addEventListener("click", function () {
       if (facilities.has(key)) facilities.delete(key);
@@ -55,104 +60,98 @@
   }
 
   function weekdayInHK() {
-    const day = new Date().toLocaleString("en-US", { timeZone: "Asia/Hong_Kong", weekday: "short" });
+    var day = new Date().toLocaleString("en-US", { timeZone: "Asia/Hong_Kong", weekday: "short" });
     return { Sun: "日", Mon: "一", Tue: "二", Wed: "三", Thu: "四", Fri: "五", Sat: "六" }[day];
   }
 
   function matchesDay(label, today) {
-    const s = label.replace(/\s/g, "");
-    if (s.includes("公眾假期") && !s.includes("至") && !s.includes("、") && s !== "公眾假期") {
-      /* fall through */
+    var s = String(label || "").replace(/\s/g, "");
+    if (s === "公眾假期" || s === "PH") return false;
+    if (s.indexOf("一至日") !== -1 || /Mon-Sun/i.test(s)) return true;
+    var map = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 日: 7 };
+    var t = map[today];
+    var range = s.match(/([一二三四五六日])至([一二三四五六日])/);
+    if (range && t) {
+      if (t >= map[range[1]] && t <= map[range[2]]) return true;
     }
-    if (s === "公眾假期") return false;
-    if (s.includes("一至日")) return true;
-    const map = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 日: 7 };
-    const t = map[today];
-    const range = s.match(/([一二三四五六日])至([一二三四五六日])/);
-    if (range) {
-      const a = map[range[1]], b = map[range[2]];
-      if (a && b && t >= a && t <= b) return true;
-    }
-    if (s.includes(today)) return true;
+    if (s.indexOf(today) !== -1) return true;
     return false;
   }
 
   function todayHours(hours) {
-    const today = weekdayInHK();
-    const preferred = hours.filter(function (h) {
-      return matchesDay(h.days, today) && h.days !== "公眾假期";
+    var today = weekdayInHK();
+    var preferred = (hours || []).filter(function (h) {
+      return matchesDay(h.days, today);
     });
-    // Prefer a specific day over a broad range if both match
-    preferred.sort(function (a, b) {
-      return a.days.length - b.days.length;
-    });
+    preferred.sort(function (a, b) { return String(a.days).length - String(b.days).length; });
     return preferred[0] || null;
   }
 
-  function mapsUrl(store) {
-    return "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent("美國冒險樂園 " + store.name + " " + store.address);
+  function field(store, key) {
+    var value = store[key];
+    if (value && typeof value === "object") return value[lang] || value.zh || "";
+    return value || "";
   }
 
   function render() {
-    const q = query.toLowerCase();
-    const shown = window.JG_STORES.filter(function (s) {
+    var q = query.toLowerCase();
+    var stores = window.JG_STORES || [];
+    var shown = stores.filter(function (s) {
       if (region !== "all" && s.region !== region) return false;
       if (facilities.size) {
-        for (const f of facilities) {
-          if (!s.facilities.includes(f)) return false;
+        for (var f of facilities) {
+          if (!s.facilities || s.facilities.indexOf(f) === -1) return false;
         }
       }
       if (q) {
-        const hay = (s.name + " " + s.address + " " + (regionLabels[s.region] || "")).toLowerCase();
-        if (!hay.includes(q)) return false;
+        var hay = (field(s, "name") + " " + field(s, "address") + " " + (s.name && s.name.zh || "") + " " + (s.name && s.name.en || "") + " " + (s.address && s.address.zh || "") + " " + (s.address && s.address.en || "") + " " + (labels[s.region] || "")).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
       }
       return true;
     });
 
-    const count = document.getElementById("store-count");
-    count.textContent = "顯示 " + shown.length + " 間分店（共 " + window.JG_STORES.length + " 間）";
-
+    var count = document.getElementById("store-count");
+    if (count) {
+      count.textContent = lang === "en"
+        ? labels.shown + " " + shown.length + " " + labels.of + " " + stores.length
+        : labels.shown + " " + shown.length + " 間分店（" + labels.of + " " + stores.length + " 間）";
+    }
     if (!shown.length) {
-      listEl.innerHTML = '<p class="empty">搵唔到符合條件嘅分店，試下改搜尋字或篩選。</p>';
+      listEl.innerHTML = '<p class="empty">' + labels.empty + "</p>";
       return;
     }
-
     listEl.innerHTML = shown.map(function (s) {
-      const th = todayHours(s.hours || []);
-      const hoursLine = th
-        ? '<p class="hours"><strong>今日 ' + th.open + "–" + th.close + "</strong>（" + th.days + "）</p>"
+      var hours = (s.hours && (s.hours[lang] || s.hours.zh)) || [];
+      var th = todayHours(hours);
+      var hoursLine = th
+        ? '<p class="hours"><strong>' + labels.today + " " + th.open + "–" + th.close + "</strong>（" + th.days + "）</p>"
         : "";
-      const allHours = (s.hours || []).map(function (h) {
-        return h.days + " " + h.open + "–" + h.close;
-      }).join("；");
-      const badges = [
-        s.facilities.includes("maze") ? '<span class="badge">彈跳迷宮</span>' : "",
-        s.facilities.includes("party") ? '<span class="badge party">派對</span>' : ""
+      var allHours = hours.map(function (h) { return h.days + " " + h.open + "–" + h.close; }).join("；");
+      var badges = [
+        s.facilities && s.facilities.indexOf("maze") !== -1 ? '<span class="badge">' + labels.maze + "</span>" : "",
+        s.facilities && s.facilities.indexOf("party") !== -1 ? '<span class="badge party">' + labels.party + "</span>" : ""
       ].join("");
-      return (
-        '<article class="store" id="' + encodeURIComponent(s.name) + '">' +
-          "<h2>" + s.name + "</h2>" +
-          '<p class="meta">' + (regionLabels[s.region] || "") + " · " + s.address + "</p>" +
-          hoursLine +
-          (allHours ? '<p class="hours">營業時間：' + allHours + "</p>" : "") +
-          (badges ? '<div class="badges">' + badges + "</div>" : "") +
-          '<div class="store-actions">' +
-            (s.phone ? '<a href="tel:' + s.phone_tel + '">致電 ' + s.phone + "</a>" : "") +
-            '<a href="' + mapsUrl(s) + '" target="_blank" rel="noopener noreferrer">地圖</a>' +
-          "</div>" +
-        "</article>"
-      );
+      var tel = s.phone_tel ? '<a href="tel:' + s.phone_tel + '">' + labels.call + " " + (s.phone_display || s.phone) + "</a>" : "";
+      var map = s.geo ? '<a href="' + s.map_url + '" target="_blank" rel="noopener noreferrer">' + labels.map + "</a>" : "";
+      return '<article class="store">' +
+        '<h2><a href="' + prefix + s.slug + '/">' + field(s, "name") + "</a></h2>" +
+        '<p class="meta">' + (labels[s.region] || "") + " · " + field(s, "address") + "</p>" +
+        hoursLine +
+        (allHours ? '<p class="hours">' + labels.hours + "：" + allHours + "</p>" : "") +
+        (badges ? '<div class="badges">' + badges + "</div>" : "") +
+        '<div class="store-actions">' + tel + map +
+          '<a href="' + prefix + s.slug + '/">' + labels.detail + "</a>" +
+        "</div></article>";
     }).join("");
   }
 
-  fetch("data/stores.json")
+  fetch(listEl.getAttribute("data-stores"))
     .then(function (r) { return r.json(); })
     .then(function (data) {
       window.JG_STORES = data;
       render();
     })
     .catch(function () {
-      listEl.innerHTML = '<p class="empty">分店資料暫時載入唔到。</p>';
+      listEl.innerHTML = '<p class="empty">' + labels.fail + "</p>";
     });
 })();

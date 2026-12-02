@@ -1,19 +1,25 @@
-# 美國冒險樂園網站樣版（靜態預覽）
+# 美國冒險樂園臨時預覽
 
-呢個資料夾係可行性樣版，只有兩頁：**主頁**同**分店地址**。用靜態 HTML／CSS／JS，適合放上 GitHub Pages。唔會改到正式網站 jumpingym.com。
+靜態預覽，放喺 GitHub Pages：<https://derekoffice2011.github.io/test/>
+
+文字同圖片來自 2026-12-02 嘅 jumpingym.com 公開頁面。呢個預覽唔會改正式網站，亦沒有預訂、付款或會員登入。
 
 ## 頁面
 
-- `index.html`：任務導向主頁（搵分店、籌辦派對、最新消息）。推廣用文字列出，唔再單靠海報圖。
-- `branches.html`：可搜尋、可按港島／九龍／新界同設施（彈跳迷宮、派對）篩選。地址、營業時間、電話用文字顯示。
-- `data/stores.json`：62 間分店資料，取自 2026-11-30 官方公開頁面，上線前需再核對。
-- 預訂同付款唔包括喺呢個樣版。
+- `/` 主頁
+- `/life4cuts2026/` 人生四格遊戲卡
+- `/branches/` 分店搜尋
+- `/store/<slug>/` 每間分店
+- `/party/birthdayparty/` 生日派對簡介
+- `/member-zone/member-benefit/` 會員優惠（公開資料）
+- `/about/` 關於我們
+- `/news/` 最新消息
+- `/awards/` 好學生獎勵計劃
+- `/gallery/` 相簿
+- `/clippings/` 傳媒報導
+- `/terms/` 服務條款
+- `/recruit/` 加入我們
+- `/contact/` 聯絡我們
+- 有官方英文嘅頁面喺 `/en/` 下面
 
-## 設計重點
-
-- 流動版優先，選單同按鈕適合手指操作
-- 保留現有商標同品牌色彩，版面改為清楚文字結構
-- 主語言繁體中文（香港）；英文按鈕只作示意
-- 分店頁示範日後 SEO／GEO 需要嘅結構化資料（店名、地址、時間、電話）
-
-等 GitHub repo 網址到齊，將呢個資料夾內容放上 repo 根目錄，再開 GitHub Pages 即可預覽。
+分店資料喺 `data/stores.json`。
