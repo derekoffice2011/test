@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>分店地址</title>
+  <meta name="description" content="搜尋美國冒險樂園分店地址、營業時間同電話。">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="sample-bar">呢個係<strong>臨時預覽</strong>，並非正式網站。資料取自 jumpingym.com 公開頁面。 <a href="https://www.jumpingym.com/" target="_blank" rel="noopener noreferrer">jumpingym.com</a></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/logo.png" width="365" height="146" alt="美國冒險樂園">
+        <span class="brand-text"><strong>美國冒險樂園</strong><span>Jumpin Gym U.S.A.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="開啟選單"><span></span></button>
+      <nav class="site-nav" id="site-nav"><ul>
+        <li><a href="../branches/" class="nav-cta" aria-current="page">搜分店</a></li><li><a href="../party/birthdayparty/" class="nav-cta secondary">籌辦派對</a></li><li><a href="../life4cuts2026/">人生四格</a></li><li><a href="../member-zone/member-benefit/">會員優惠</a></li><li class="lang-switch" aria-label="語言"><span class="on">繁</span><span aria-hidden="true">·</span><a class="off" href="../en/branches/">EN</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="main">
+    
+    <div class="wrap page-head">
+      <h1>分店地址</h1>
+      <p>以下地址、營業時間同電話，係官方分店頁公開嘅文字。</p>
+    </div>
+    <div class="wrap">
+      <div class="search-row">
+        <label for="store-q">搜尋分店</label>
+        <input type="search" id="store-q" name="q" placeholder="輸入商場、地區或店名，例如「太古」或「黃埔」" autocomplete="off">
+      </div>
+      <div class="filters" role="group" aria-label="地區"><button type="button" class="chip" data-region="all" aria-pressed="true">全部</button><button type="button" class="chip" data-region="hki" aria-pressed="false">港島</button><button type="button" class="chip" data-region="kln" aria-pressed="false">九龍</button><button type="button" class="chip" data-region="nt" aria-pressed="false">新界</button></div>
+      <div class="filters" role="group" aria-label="設施"><button type="button" class="chip" data-facility="maze" aria-pressed="false">彈跳迷宮</button><button type="button" class="chip" data-facility="party" aria-pressed="false">派對</button></div>
+      <p class="count" id="store-count" aria-live="polite"></p>
+      <div class="store-list" id="store-list" data-stores="../data/stores.json" data-prefix="../store/" data-lang="zh"></div>
+      <noscript><ul><li><a href="../store/city-plaza/">太古城中心</a></li><li><a href="../store/harbour-north/">北角匯二期</a></li><li><a href="../store/island-resort-mall/">小西灣藍灣廣場</a></li><li><a href="../store/lee-garden/">銅鑼灣利舞臺</a></li><li><a href="../store/causeway-bay-island-beverley/">銅鑼灣金百利</a></li><li><a href="../store/the-southside/">黃竹坑The Southside</a></li><li><a href="../store/whampoa-garden/">黃埔花園</a></li><li><a href="../store/ocean-terminal/">尖沙咀海運大厦</a></li><li><a href="../store/k11-art-mall/">K11 Art Mall</a></li><li><a href="../store/k11-musea/">K11 MUSEA</a></li><li><a href="../store/pioneer-center/">始創中心</a></li><li><a href="../store/moko/">新世紀廣場</a></li><li><a href="../store/mong-kok-t-o-p/">旺角T.O.P</a></li><li><a href="../store/mongkok-mandarin-plaza/">旺角文華商場</a></li><li><a href="../store/dragon-centre/">深水埗西九龍中心</a></li><li><a href="../store/the-pacifica-mall/">荔枝角宇晴滙商場</a></li><li><a href="../store/nam-cheong-v-walk/">南昌V Walk商場</a></li><li><a href="../store/metro-city-phase-ii/">將軍澳新都城2期</a></li><li><a href="../store/tko-plaza/">將軍澳廣場</a></li><li><a href="../store/east-point-city/">東港城</a></li><li><a href="../store/papillons-square/">將軍澳翩滙坊</a></li><li><a href="../store/metro-town/">調景嶺都會駅</a></li><li><a href="../store/metro-harbour-plaza/">大角咀港灣豪庭廣場</a></li><li><a href="../store/grand-waterfront-plaza/">土瓜灣翔龍灣廣場</a></li><li><a href="../store/olympian-city-2/">九龍奧海城2期</a></li><li><a href="../store/lok-fu-plaza/">樂富廣場</a></li><li><a href="../store/festival-walk/">九龍塘又一城</a></li><li><a href="../store/kai-tak-mall-2/">啟德零售館</a></li><li><a href="../store/tsz-wan-shan-shopping-centre/">慈雲山中心</a></li><li><a href="../store/kai-tin-shopping-centre/">藍田啟田商場</a></li><li><a href="../store/yue-man-square/">觀塘裕民坊</a></li><li><a href="../store/the-angle/">觀塘The ANGLE</a></li><li><a href="../store/diamond-hill-plaza-hollywood/">鑽石山荷里活廣場</a></li><li><a href="../store/yuen-long-plaza/">元朗廣場</a></li><li><a href="../store/butterfly-plaza/">屯門蝴蝶廣場</a></li><li><a href="../store/airside/">啟德AIRSIDE</a></li><li><a href="../store/cullinan-sky-mall/">天璽．天Mall</a></li><li><a href="../store/amoy-plaza-phase-iii/">淘大商場三期</a></li><li><a href="../store/lei-yue-mun-plaza/">鯉魚門廣場</a></li><li><a href="../store/trend-plaza/">屯門時代廣場</a></li><li><a href="../store/waldorf-shopping-arcade/">屯門華都商場</a></li><li><a href="../store/leung-king-plaza/">屯門良景廣場</a></li><li><a href="../store/tuen-mun-v-city/">屯門V City</a></li><li><a href="../store/fortune-kingswood/">天水圍置富嘉湖二期</a></li><li><a href="../store/tsuen-wan-citywalk/">荃灣荃新天地</a></li><li><a href="../store/tin-shui-wai-t-town/">天水圍 T Town</a></li><li><a href="../store/tsuen-wan-plaza/">荃灣廣場</a></li><li><a href="../store/panda-place/">悅來坊商場</a></li><li><a href="../store/tsuen-wan-nina-tower-2/">荃灣如心廣場二期</a></li><li><a href="../store/d-park/">荃灣愉景新城</a></li><li><a href="../store/metroplaza/">葵芳新都會廣場</a></li><li><a href="../store/maritime-square-2/">青衣城</a></li><li><a href="../store/citygate/">東涌東薈城</a></li><li><a href="../store/wo-che-plaza/">沙田禾輋廣場</a></li><li><a href="../store/sha-tin-new-town-plaza/">沙田新城巿廣場</a></li><li><a href="../store/fu-shin-estate/">大埔富善邨商場</a></li><li><a href="../store/tai-po-mega-mall/">大埔超級城</a></li><li><a href="../store/fanling-centre/">粉嶺中心</a></li><li><a href="../store/sheung-shui-town-centre/">上水名都商場</a></li><li><a href="../store/landmark-north/">上水廣場</a></li><li><a href="../store/sai-sha-go-park/">西貢西沙GO PARK</a></li><li><a href="../store/mostown-phase-5/">馬鞍山新港城中心</a></li></ul></noscript>
+    </div>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <ul class="footer-links"><li><a href="../about/">關於我們</a></li><li><a href="../news/">最新消息</a></li><li><a href="../awards/">好學生獎勵計劃</a></li><li><a href="../gallery/">相簿</a></li><li><a href="../clippings/">傳媒報導</a></li><li><a href="../terms/">服務條款</a></li><li><a href="../recruit/">加入我們</a></li><li><a href="../contact/">聯絡我們</a></li></ul>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/JumpinGymU.S.A" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.youtube.com/user/jpg0609/featured" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://register.jumpingym.com/foundation/aboutus.aspx" target="_blank" rel="noopener noreferrer">兒童基金</a></li>
+        </ul>
+      </div>
+      <p class="legal">Copyright © Jumpin Gym U.S.A. Ltd. All Rights Reserved. 呢頁係臨時預覽，並非已上線網站。</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
