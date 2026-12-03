@@ -1,0 +1,33 @@
+Official mascot-related artwork kept in this redesign sample.
+Downloaded from https://www.jumpingym.com on 2026-12-03 (HKT).
+
+UNALTERED OFFICIAL POSTER (still used as the VIP announcement card image)
+-------------------------------------------------------------------------
+Source page:
+  https://www.jumpingym.com/member-zone/VIPinformation
+Source image:
+  https://www.jumpingym.com/image/data/member-zone/VIP%20information/2026-01-VIP-Poster(WEB)-v2-01.jpg
+Local unchanged copy:
+  assets/mascot/2026-01-VIP-Poster(WEB)-v2-01.jpg
+  (same file also at assets/member/member-zone_VIP_information_2026-01-VIP-Poster(WEB)-v2-01.jpg)
+The homepage 「官方現正公布」 VIP card displays this unaltered poster (cropped in CSS
+to a 16:9 frame with object-fit: cover, same size as neighbouring cards).
+
+REMOVED IN THE 2026-12-03 THIRD PASS
+------------------------------------
+Decorative crops previously cut from the official VIP poster were removed from the
+sample and deleted from this folder. They are no longer used on any page:
+  assets/mascot/orange-bunny-label.png
+  assets/mascot/orange-bunny-jenga.png
+
+OFFICIAL DECORATIVE ART (not the mascot; used to brighten the page)
+-----------------------------------------------------------------
+  assets/brand/bg-box-gifts.png   https://www.jumpingym.com/image/data/content/bg-box-gifts.png
+  assets/brand/bg-box-shops.png   https://www.jumpingym.com/image/data/content/bg-box-shops.png
+  assets/brand/bg-ticket01.png    https://www.jumpingym.com/image/data/content/bg-ticket01.png
+  assets/brand/bg-ticket02.png    https://www.jumpingym.com/image/data/content/bg-ticket02.png
+  assets/brand/bg-ticket03.png    https://www.jumpingym.com/image/data/content/bg-ticket03.png
+  assets/brand/bg-ticket04.png    https://www.jumpingym.com/image/data/content/bg-ticket04.png
+  assets/brand/logo_forward.jpg   https://www.jumpingym.com/image/data/logo_forward.jpg
+  assets/brand/JPG_Bg-01.jpg      https://www.jumpingym.com/image/data/home/JPG_Bg-01.jpg
+  assets/misc/data_home_JPG_Bg-01.jpg  (already downloaded earlier from the same official URL)
