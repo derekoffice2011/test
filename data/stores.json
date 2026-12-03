@@ -1,0 +1,4588 @@
+[
+  {
+    "slug": "city-plaza",
+    "region": "hki",
+    "name": {
+      "zh": "太古城中心",
+      "en": "City Plaza"
+    },
+    "address": {
+      "zh": "太古城中心第二期 103B 舖",
+      "en": "Shop103B, 1/F., City Plaza, Tai Koo Shing"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "25600003",
+    "phone_display": "2560 0003",
+    "phone_tel": "+85225600003",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.2861881,
+      "lng": 114.21700720000001
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/taikoo-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2861881%2C114.21700720000001",
+    "map_image_local": "assets/maps/data_map_taikoo-480x360.png"
+  },
+  {
+    "slug": "harbour-north",
+    "region": "hki",
+    "name": {
+      "zh": "北角匯二期",
+      "en": "Harbour North"
+    },
+    "address": {
+      "zh": "北角匯二期1樓114-115號舖",
+      "en": "Shop 114-115, Level 1, Harbour North, Phase 2, North Point"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六、日及公眾假期",
+          "open": "10:30",
+          "close": "22:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "SAT,SUN AND PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2230(六、日及公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(SAT,SUN AND PH)"
+    },
+    "phone": "27309618",
+    "phone_display": "2730 9618",
+    "phone_tel": "+85227309618",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2932042,
+      "lng": 114.1991302
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/HNMAP-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2932042%2C114.1991302",
+    "map_image_local": "assets/maps/data_map_HNMAP-480x360.PNG"
+  },
+  {
+    "slug": "island-resort-mall",
+    "region": "hki",
+    "name": {
+      "zh": "小西灣藍灣廣場",
+      "en": "Island Resort Mall"
+    },
+    "address": {
+      "zh": "小西灣藍灣廣場一樓101B號",
+      "en": "Shop No. 101B, First Floor, Island Resort Mall, Siu Sai Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "22641433",
+    "phone_display": "2264 1433",
+    "phone_tel": "+85222641433",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2659424,
+      "lng": 114.2490227
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/harmony-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2659424%2C114.2490227",
+    "map_image_local": "assets/maps/data_map_harmony-480x360.png"
+  },
+  {
+    "slug": "lee-garden",
+    "region": "hki",
+    "name": {
+      "zh": "銅鑼灣利舞臺",
+      "en": "Lee Garden"
+    },
+    "address": {
+      "zh": "銅鑼灣波斯富街99號利舞臺4樓",
+      "en": "Portion of fourth floor, Lee Theatre Plaza, 99 Percival Street, Causeway Bay"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "26426166",
+    "phone_display": "2642 6166",
+    "phone_tel": "+85226426166",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2782804,
+      "lng": 114.1829565
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/lee theatre-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2782804%2C114.1829565",
+    "map_image_local": "assets/maps/data_map_lee_theatre-480x360.png"
+  },
+  {
+    "slug": "causeway-bay-island-beverley",
+    "region": "hki",
+    "name": {
+      "zh": "銅鑼灣金百利",
+      "en": "Causeway Bay Island Beverley"
+    },
+    "address": {
+      "zh": "銅鑼灣記利佐治街1號金百利地庫1樓 及 2樓",
+      "en": "Basement one and Basement two of Island Beverley, 1 Great George Street, Causeway Bay, Hong Kong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "days": "五",
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "六",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "days": "日",
+          "open": "11:30",
+          "close": "23:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "days": "Fri",
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "Sat & PH Eve",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "days": "Sun & PH",
+          "open": "11:30",
+          "close": "23:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1200-2300(一至四) 1200-2330(五) 1130-2330(六) 1130-2300(日)",
+      "en": "Open Hours:1200-2300(Mon-Thu) 1200-2330(Fri) 1130-2330(Sat & PH Eve) 1130-2300(Sun & PH)"
+    },
+    "phone": "35681956",
+    "phone_display": "3568 1956",
+    "phone_tel": "+85235681956",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2803807,
+      "lng": 114.1849135
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/IB-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2803807%2C114.1849135",
+    "map_image_local": "assets/maps/data_map_IB-480x360.png"
+  },
+  {
+    "slug": "the-southside",
+    "region": "hki",
+    "name": {
+      "zh": "黃竹坑The Southside",
+      "en": "The Southside"
+    },
+    "address": {
+      "zh": "黃竹坑The Southside Shop G/F G14-15",
+      "en": "Shop G14-15, G/F, The Southside, Wong Chuk Hang, Hong Kong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "23321468",
+    "phone_display": "2332 1468",
+    "phone_tel": "+85223321468",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2470442,
+      "lng": 114.1667911
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/SOU map-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2470442%2C114.1667911",
+    "map_image_local": "assets/maps/data_map_SOU_map-480x360.png"
+  },
+  {
+    "slug": "whampoa-garden",
+    "region": "kln",
+    "name": {
+      "zh": "黃埔花園",
+      "en": "Whampoa Garden"
+    },
+    "address": {
+      "zh": "黃埔花園十一期聚寶坊地庫",
+      "en": "Shop 2B2, 2nd Basement, Treasure World, Site 11, Whampoa Garden, Hunghom"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1000-2230(六) 1000-2200(日) 1000-2230(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2230(PH)"
+    },
+    "phone": "23623855",
+    "phone_display": "2362 3855",
+    "phone_tel": "+85223623855",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3053656,
+      "lng": 114.1895298
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/whampoa-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3053656%2C114.1895298",
+    "map_image_local": "assets/maps/data_map_whampoa-480x360.png"
+  },
+  {
+    "slug": "ocean-terminal",
+    "region": "kln",
+    "name": {
+      "zh": "尖沙咀海運大厦",
+      "en": "Ocean Terminal"
+    },
+    "address": {
+      "zh": "尖沙咀海運大厦地下OT G11號舖",
+      "en": "FLAT/RM OT G11, G/F , Ocean Terminall, Tsim Sha Tsui"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1000-2200(一至四) 1000-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1000-2200(Mon-Thu) 1000-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "23779551",
+    "phone_display": "2377 9551",
+    "phone_tel": "+85223779551",
+    "facilities": [],
+    "geo": {
+      "lat": 22.295181,
+      "lng": 114.168004
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/tsimshatsui-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.295181%2C114.168004",
+    "map_image_local": "assets/maps/data_map_tsimshatsui-480x360.png"
+  },
+  {
+    "slug": "k11-art-mall",
+    "region": "kln",
+    "name": {
+      "zh": "K11 Art Mall",
+      "en": "K11 Art Mall"
+    },
+    "address": {
+      "zh": "尖沙咀 K11 Art Mall 1樓 107號舖",
+      "en": "Shop 107, 1/F, K11 Art Mall, Tsim Sha Tsui, Kowloon"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六、日及公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat, Sun and PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2200(六、日及公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(Sat, Sun and PH)"
+    },
+    "phone": "35498729",
+    "phone_display": "3549 8729",
+    "phone_tel": "+85235498729",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2975128,
+      "lng": 114.1733859
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/art-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2975128%2C114.1733859",
+    "map_image_local": "assets/maps/data_map_art-480x360.PNG"
+  },
+  {
+    "slug": "k11-musea",
+    "region": "kln",
+    "name": {
+      "zh": "K11 MUSEA",
+      "en": "K11 MUSEA"
+    },
+    "address": {
+      "zh": "尖沙咀K11 MUSEA B233號舖",
+      "en": "SHOP B233, K11 MUSEA"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六、日及公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat, Sun and PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2200(六、日及公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(Sat, Sun and PH)"
+    },
+    "phone": "35685718",
+    "phone_display": "3568 5718",
+    "phone_tel": "+85235685718",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2941573,
+      "lng": 114.1713523
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/147MUS-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2941573%2C114.1713523",
+    "map_image_local": "assets/maps/data_map_147MUS-480x360.PNG"
+  },
+  {
+    "slug": "pioneer-center",
+    "region": "kln",
+    "name": {
+      "zh": "始創中心",
+      "en": "Pioneer Center"
+    },
+    "address": {
+      "zh": "旺角始創中心地庫B01A號舖",
+      "en": "Shop No.B01A, B/F, Pioneer Center, Mong Kok"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "23657633",
+    "phone_display": "2365 7633",
+    "phone_tel": "+85223657633",
+    "facilities": [],
+    "geo": {
+      "lat": 22.322556,
+      "lng": 114.166926
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/PI2 -480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.322556%2C114.166926",
+    "map_image_local": "assets/maps/data_map_PI2_-480x360.jpg"
+  },
+  {
+    "slug": "moko",
+    "region": "kln",
+    "name": {
+      "zh": "新世紀廣場",
+      "en": "MOKO"
+    },
+    "address": {
+      "zh": "旺角MOKO新世紀廣場445號鋪",
+      "en": "Shop NO. 445 LEVEL 4 MOKO MONGKOK"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)"
+    },
+    "phone": "23374622",
+    "phone_display": "2337 4622",
+    "phone_tel": "+85223374622",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3228601,
+      "lng": 114.1718035
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/Moko-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3228601%2C114.1718035",
+    "map_image_local": "assets/maps/data_map_Moko-480x360.png"
+  },
+  {
+    "slug": "mong-kok-t-o-p",
+    "region": "kln",
+    "name": {
+      "zh": "旺角T.O.P",
+      "en": "Mong Kok T.O.P"
+    },
+    "address": {
+      "zh": "旺角彌敦道700號 (TOP) MTR層 M06A, M12及M13號舖",
+      "en": "Shop M06A, M12 & M13, MTR Floor, now known as \"T.O.P This is our place\", 700 Nathan Road, Mongkok, Kowloon, Hong Kong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thur",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1030-2230(六) 1030-2200(日)",
+      "en": "Open Hours:1100-2200(Mon-Thur) 1100-2230(Fri) 1030-2230(Sat) 1030-2200(Sun)"
+    },
+    "phone": "39569875",
+    "phone_display": "3956 9875",
+    "phone_tel": "+85239569875",
+    "facilities": [],
+    "geo": {
+      "lat": 22.320438,
+      "lng": 114.1689768
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/TOP Map-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.320438%2C114.1689768",
+    "map_image_local": "assets/maps/data_map_TOP_Map-480x360.png"
+  },
+  {
+    "slug": "mongkok-mandarin-plaza",
+    "region": "kln",
+    "name": {
+      "zh": "旺角文華商場",
+      "en": "Mongkok Mandarin Plaza"
+    },
+    "address": {
+      "zh": "旺角砵蘭街240-240號文華商場2樓SHOP B & C",
+      "en": "Shop B and C, 2nd Floor, Mandarin Plaza Mongkok, Nos. 240-244 Porland Street, MONGKOK"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "days": "五",
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "六",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "days": "日 , 公眾假期",
+          "open": "11:30",
+          "close": "23:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "12:00",
+          "close": "23:00"
+        },
+        {
+          "days": "Fri",
+          "open": "12:00",
+          "close": "23:30"
+        },
+        {
+          "days": "Sat",
+          "open": "11:30",
+          "close": "23:30"
+        },
+        {
+          "days": "Sun & PH",
+          "open": "11:30",
+          "close": "23:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1200-2300(一至四) 1200-2330(五) 1130-2330(六) 1130-2300(日 , 公眾假期)",
+      "en": "Opening Hours:1200-2300(Mon-Thu) 1200-2330(Fri) 1130-2330(Sat) 1130-2300(Sun & PH)"
+    },
+    "phone": "27703818",
+    "phone_display": "2770 3818",
+    "phone_tel": "+85227703818",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3182773,
+      "lng": 114.1681298
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MPM-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3182773%2C114.1681298",
+    "map_image_local": "assets/maps/data_map_MPM-480x360.PNG"
+  },
+  {
+    "slug": "dragon-centre",
+    "region": "kln",
+    "name": {
+      "zh": "深水埗西九龍中心",
+      "en": "Dragon Centre"
+    },
+    "address": {
+      "zh": "西九龍中心6樓601B號舖",
+      "en": "Shop No. 601B, 6/F., Dragon Centre,Sham Shui Po"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "23616108",
+    "phone_display": "2361 6108",
+    "phone_tel": "+85223616108",
+    "facilities": [],
+    "geo": {
+      "lat": 22.331092,
+      "lng": 114.1597845
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/westkowloon-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.331092%2C114.1597845",
+    "map_image_local": "assets/maps/data_map_westkowloon-480x360.png"
+  },
+  {
+    "slug": "the-pacifica-mall",
+    "region": "kln",
+    "name": {
+      "zh": "荔枝角宇晴滙商場",
+      "en": "The Pacifica Mall"
+    },
+    "address": {
+      "zh": "荔枝角深盛路9號宇晴滙商場2樓91-93號舖",
+      "en": "Shop Nos. 91-93 on the Second Floor of The Pacifica Mall, 9 Sham Shing Road, Lai Chi Kok"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2200(六) 1030-2200(日)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(Sat) 1030-2200(Sun)"
+    },
+    "phone": "22678973",
+    "phone_display": "2267 8973",
+    "phone_tel": "+85222678973",
+    "facilities": [],
+    "geo": {
+      "lat": 22.333958,
+      "lng": 114.1490707
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/PAC-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.333958%2C114.1490707",
+    "map_image_local": "assets/maps/data_map_PAC-480x360.PNG"
+  },
+  {
+    "slug": "nam-cheong-v-walk",
+    "region": "kln",
+    "name": {
+      "zh": "南昌V Walk商場",
+      "en": "Nam Cheong V Walk"
+    },
+    "address": {
+      "zh": "南昌V Walk商場2樓139a-5&6號舖",
+      "en": "Shop Nos. L2-139a-5&6 on Level Two, V Walk, 28 Sham Mong Road, Kowloon"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日、公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri,Sat & Sun",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1000-2200 (一至日、公眾假期)",
+      "en": "Open Hours:1000-2200(Mon-Fri,Sat & Sun)"
+    },
+    "phone": "39569635",
+    "phone_display": "3956 9635",
+    "phone_tel": "+85239569635",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3268794,
+      "lng": 114.1518069
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/VW-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3268794%2C114.1518069",
+    "map_image_local": "assets/maps/data_map_VW-480x360.PNG"
+  },
+  {
+    "slug": "metro-city-phase-ii",
+    "region": "nt",
+    "name": {
+      "zh": "將軍澳新都城2期",
+      "en": "Metro City Phase II"
+    },
+    "address": {
+      "zh": "將軍澳新都城 2 期 1 樓,1046-47號舖",
+      "en": "Shop 1046-47, L1, Metro City Phase II , Tseung Kwan O"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六、日及公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat, Sun&PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至五) 1030-2200(六、日及公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Fri) 1030-2200(Sat, Sun&PH)"
+    },
+    "phone": "25193266",
+    "phone_display": "2519 3266",
+    "phone_tel": "+85225193266",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3226071,
+      "lng": 114.2575655
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MC2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3226071%2C114.2575655",
+    "map_image_local": "assets/maps/data_map_MC2-480x360.jpg"
+  },
+  {
+    "slug": "tko-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "將軍澳廣場",
+      "en": "TKO Plaza"
+    },
+    "address": {
+      "zh": "將軍澳廣場1樓1-082至084 號舖",
+      "en": "Shop Nos. 1-082 to 1-084, TKO Plaza,Tseung Kwan O"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "24072611",
+    "phone_display": "2407 2611",
+    "phone_tel": "+85224072611",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3090651,
+      "lng": 114.2602293
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/TKOP112-480x360.JPG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3090651%2C114.2602293",
+    "map_image_local": "assets/maps/data_map_TKOP112-480x360.JPG"
+  },
+  {
+    "slug": "east-point-city",
+    "region": "nt",
+    "name": {
+      "zh": "東港城",
+      "en": "East Point City"
+    },
+    "address": {
+      "zh": "將軍澳東港城2樓237A & 237B",
+      "en": "Shop 237A & 237B,Level 2, East Point City, Tseung Kwan O"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "23879170",
+    "phone_display": "2387 9170",
+    "phone_tel": "+85223879170",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3163852,
+      "lng": 114.2631547
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/118EPC2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3163852%2C114.2631547",
+    "map_image_local": "assets/maps/data_map_118EPC2-480x360.jpg"
+  },
+  {
+    "slug": "papillons-square",
+    "region": "nt",
+    "name": {
+      "zh": "將軍澳翩滙坊",
+      "en": "Papillons Square"
+    },
+    "address": {
+      "zh": "將軍澳翩滙坊地庫Shop1&2",
+      "en": "Shop Nos. 1&2, Basement 1 Floor,Papillons Square, Tseung Kwan O"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "28241338",
+    "phone_display": "2824 1338",
+    "phone_tel": "+85228241338",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3048095,
+      "lng": 114.2595398
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/PSD-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3048095%2C114.2595398",
+    "map_image_local": "assets/maps/data_map_PSD-480x360.jpg"
+  },
+  {
+    "slug": "metro-town",
+    "region": "nt",
+    "name": {
+      "zh": "調景嶺都會駅",
+      "en": "Metro Town"
+    },
+    "address": {
+      "zh": "將軍澳調景嶺都會駅 L2-041號舖",
+      "en": "Shop L2-041, Metro Town, Tiu Keng Leng, Tseung Kwan O"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1000-2230(六) 1000-2200(日) 1000-2230(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2230(PH)"
+    },
+    "phone": "23896654",
+    "phone_display": "2389 6654",
+    "phone_tel": "+85223896654",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3057731,
+      "lng": 114.2509997
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MET-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3057731%2C114.2509997",
+    "map_image_local": "assets/maps/data_map_MET-480x360.PNG"
+  },
+  {
+    "slug": "metro-harbour-plaza",
+    "region": "kln",
+    "name": {
+      "zh": "大角咀港灣豪庭廣場",
+      "en": "Metro Harbour Plaza"
+    },
+    "address": {
+      "zh": "大角咀港灣豪庭廣場 1 樓 127-128 & 129號舖",
+      "en": "Shop Nos 127-128 & 129, Level One, Metro Harbour Plaza, Tai Kok Tsui"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "25486713",
+    "phone_display": "2548 6713",
+    "phone_tel": "+85225486713",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3245674,
+      "lng": 114.1601567
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MHP-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3245674%2C114.1601567",
+    "map_image_local": "assets/maps/data_map_MHP-480x360.jpg"
+  },
+  {
+    "slug": "grand-waterfront-plaza",
+    "region": "kln",
+    "name": {
+      "zh": "土瓜灣翔龍灣廣場",
+      "en": "Grand Waterfront Plaza"
+    },
+    "address": {
+      "zh": "土瓜灣翔龍灣廣場一樓 126 號舖",
+      "en": "Shop No. 126, 1/F Grand Waterfront Plaza, To Kwa Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "24875980",
+    "phone_display": "2487 5980",
+    "phone_tel": "+85224875980",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3193804,
+      "lng": 114.1928342
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/GW02-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3193804%2C114.1928342",
+    "map_image_local": "assets/maps/data_map_GW02-480x360.jpg"
+  },
+  {
+    "slug": "olympian-city-2",
+    "region": "kln",
+    "name": {
+      "zh": "九龍奧海城2期",
+      "en": "Olympian City 2"
+    },
+    "address": {
+      "zh": "九龍奧海城2期1樓146 F,G & H號舖",
+      "en": "Shop Nos. 146 F, G & H, 1/F, Olympian City 2, Olympian City, Kowloon"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間: 11:00-22:00(一至四) 11:00-22:30(五) 10:30-22:30(六) 10:30-22:00(日) 10:30-22:00(公眾假期)",
+      "en": "Open Hours: 11:00-22:00( Mon-Thu ) 11:00-22:30( Fri ) 10:30-22:30(Sat) 10:30-22:00(Sun) 10:30-22:00(PH)"
+    },
+    "phone": "35203387",
+    "phone_display": "3520 3387",
+    "phone_tel": "+85235203387",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3168473,
+      "lng": 114.1603054
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/OC2-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3168473%2C114.1603054",
+    "map_image_local": "assets/maps/data_map_OC2-480x360.PNG"
+  },
+  {
+    "slug": "lok-fu-plaza",
+    "region": "kln",
+    "name": {
+      "zh": "樂富廣場",
+      "en": "Lok Fu Plaza"
+    },
+    "address": {
+      "zh": "九龍橫頭磡聯合道198號樂富廣場3樓3203-3204 & 3205-3208號舖",
+      "en": "Shop No. 3203-3204 & 3205-3208, Lok Fu Place, 198 Junction Road, Wang Tau Hom, Kowloon"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:10:00-22:00(一至日)",
+      "en": "Open Hours:1100-2200(Mon-Sun)"
+    },
+    "phone": "29555400",
+    "phone_display": "2955 5400",
+    "phone_tel": "+85229555400",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3383064,
+      "lng": 114.1869531
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/lokfu-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3383064%2C114.1869531",
+    "map_image_local": "assets/maps/data_map_lokfu-480x360.PNG"
+  },
+  {
+    "slug": "festival-walk",
+    "region": "kln",
+    "name": {
+      "zh": "九龍塘又一城",
+      "en": "Festival Walk"
+    },
+    "address": {
+      "zh": "九龍塘又一城L2 11 &13",
+      "en": "Units L2-11 &13, Festival Walk, Kowloon Tong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1100-2200(六) 1100-2200(日) 1100-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1100-2200(Sat) 1100-2200(Sun) 1100-2200(PH)"
+    },
+    "phone": "26104173",
+    "phone_display": "2610 4173",
+    "phone_tel": "+85226104173",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3369331,
+      "lng": 114.1738122
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/FW MAP-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3369331%2C114.1738122",
+    "map_image_local": "assets/maps/data_map_FW_MAP-480x360.jpg"
+  },
+  {
+    "slug": "kai-tak-mall-2",
+    "region": "kln",
+    "name": {
+      "zh": "啟德零售館",
+      "en": "Kai Tak Mall 2"
+    },
+    "address": {
+      "zh": "九龍城啟德體育園啟德零售館2, 2樓 M2-202-203舖",
+      "en": "Shop No. M2-202-203 on Level 2 of Kai Tak Mall 2, Kai Tak Sports Park, Kai Tak"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間: 11:00-22:00 (一至日)",
+      "en": "Open Hours: 1100-2200(Mon-Sun)"
+    },
+    "phone": "35656560",
+    "phone_display": "3565 6560",
+    "phone_tel": "+85235656560",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3258148,
+      "lng": 114.1945445
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/kai-map1-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3258148%2C114.1945445",
+    "map_image_local": "assets/maps/data_map_kai-map1-480x360.PNG"
+  },
+  {
+    "slug": "tsz-wan-shan-shopping-centre",
+    "region": "kln",
+    "name": {
+      "zh": "慈雲山中心",
+      "en": "Tsz Wan Shan Shopping Centre"
+    },
+    "address": {
+      "zh": "慈雲山中心 6 樓608-610號舖",
+      "en": "Shop Nos.608-610, Level 6, Tsz Wan Shan Shopping Centre, Tsz Wan Shan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "22677396",
+    "phone_display": "2267 7396",
+    "phone_tel": "+85222677396",
+    "facilities": [],
+    "geo": {
+      "lat": 22.348177,
+      "lng": 114.20058599999993
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/tszwanshan-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.348177%2C114.20058599999993",
+    "map_image_local": "assets/maps/data_map_tszwanshan-480x360.png"
+  },
+  {
+    "slug": "kai-tin-shopping-centre",
+    "region": "kln",
+    "name": {
+      "zh": "藍田啟田商場",
+      "en": "Kai Tin Shopping Centre"
+    },
+    "address": {
+      "zh": "藍田啟田商場 L325-L327號舖",
+      "en": "No.L325-327, 3/F, Kai Tin Shopping Centre, Lam Tin"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日)",
+      "en": "Open Hours:1030-2200(Mon-Sun)"
+    },
+    "phone": "35210006",
+    "phone_display": "3521 0006",
+    "phone_tel": "+85235210006",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3081739,
+      "lng": 114.2344944
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/KT2-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3081739%2C114.2344944",
+    "map_image_local": "assets/maps/data_map_KT2-480x360.PNG"
+  },
+  {
+    "slug": "yue-man-square",
+    "region": "kln",
+    "name": {
+      "zh": "觀塘裕民坊",
+      "en": "Yue Man Square"
+    },
+    "address": {
+      "zh": "觀塘協和街33號 裕民坊203號舖",
+      "en": "Shop 203, 2/F, Yue Man Square, 33 Hip Wo Street, Kwun Tong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日)",
+      "en": "Open Hours:1030-2200(Mon-Sun)"
+    },
+    "phone": "27894088",
+    "phone_display": "2789 4088",
+    "phone_tel": "+85227894088",
+    "facilities": [],
+    "geo": {
+      "lat": 22.313775,
+      "lng": 114.225006
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/YMS135-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.313775%2C114.225006",
+    "map_image_local": "assets/maps/data_map_YMS135-480x360.PNG"
+  },
+  {
+    "slug": "the-angle",
+    "region": "kln",
+    "name": {
+      "zh": "觀塘The ANGLE",
+      "en": "The ANGLE"
+    },
+    "address": {
+      "zh": "觀塘The ANGLE 9樓901號舖",
+      "en": "Shop No. 901, Level 9, The ANGLE, 98 How Ming Street, Kwun Tong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日)",
+      "en": "Open Hours:1030-2200(Mon-Sun)"
+    },
+    "phone": "28244038",
+    "phone_display": "2824 4038",
+    "phone_tel": "+85228244038",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3126152,
+      "lng": 114.2190348
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/SBH-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3126152%2C114.2190348",
+    "map_image_local": "assets/maps/data_map_SBH-480x360.PNG"
+  },
+  {
+    "slug": "diamond-hill-plaza-hollywood",
+    "region": "kln",
+    "name": {
+      "zh": "鑽石山荷里活廣場",
+      "en": "Diamond Hill Plaza Hollywood"
+    },
+    "address": {
+      "zh": "鑽石山荷里活廣場 3 樓316 - 317 號舖",
+      "en": "Shop No.316-317, 3/F,Plaza Hollywood, Diamond Hill"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "29555200",
+    "phone_display": "2955 5200",
+    "phone_tel": "+85229555200",
+    "facilities": [],
+    "geo": {
+      "lat": 22.340722,
+      "lng": 114.20229560000007
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/diamondhill-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.340722%2C114.20229560000007",
+    "map_image_local": "assets/maps/data_map_diamondhill-480x360.png"
+  },
+  {
+    "slug": "yuen-long-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "元朗廣場",
+      "en": "Yuen Long Plaza"
+    },
+    "address": {
+      "zh": "元朗廣場3樓349-350號舖",
+      "en": "Shop 349-350, Level 3, Yuen Long Plaza, Yuen Long"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1000-2200(一至四) 1000-2230(五) 1000-2230(六) 1000-2200(日) 1000-2230(公眾假期)",
+      "en": "Open Hours:1000-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2230(PH)"
+    },
+    "phone": "23055277",
+    "phone_display": "2305 5277",
+    "phone_tel": "+85223055277",
+    "facilities": [],
+    "geo": {
+      "lat": 22.4449456,
+      "lng": 114.0238007
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/YLP2 Map-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4449456%2C114.0238007",
+    "map_image_local": "assets/maps/data_map_YLP2_Map-480x360.png"
+  },
+  {
+    "slug": "butterfly-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "屯門蝴蝶廣場",
+      "en": "Butterfly Plaza"
+    },
+    "address": {
+      "zh": "屯門蝴蝶廣場三樓R312號舖",
+      "en": "Shop R312, Level 3, Butterfly Plaza, Tuen Mun"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2200(五) 1000-2200(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "24548633",
+    "phone_display": "2454 8633",
+    "phone_tel": "+85224548633",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3747555,
+      "lng": 113.9634072
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/butterflyplaza-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3747555%2C113.9634072",
+    "map_image_local": "assets/maps/data_map_butterflyplaza-480x360.png"
+  },
+  {
+    "slug": "airside",
+    "region": "kln",
+    "name": {
+      "zh": "啟德AIRSIDE",
+      "en": "AIRSIDE"
+    },
+    "address": {
+      "zh": "九龍啟德AIRSIDE 412-415號舖",
+      "en": "Shop 412-415, Level 4, AIRSIDE, Kai Tak"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200( 一至四 ) 1100-2200( 五 ) 1000-2200( 六 ) 1000-2200( 日 ) 1000-2200( 公眾假期 )",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1000-2200(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "27133305",
+    "phone_display": "2713 3305",
+    "phone_tel": "+85227133305",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3315111,
+      "lng": 114.19853
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/AIR-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3315111%2C114.19853",
+    "map_image_local": "assets/maps/data_map_AIR-480x360.png"
+  },
+  {
+    "slug": "cullinan-sky-mall",
+    "region": "kln",
+    "name": {
+      "zh": "天璽．天Mall",
+      "en": "Cullinan Sky Mall"
+    },
+    "address": {
+      "zh": "九龍啟德協調道10號天璽•天Mall B140 號舖",
+      "en": "Shop No. B140, Cullinan Sky Mall, 10 Concorde Road, Kai Tak, Kowloon City"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日及 公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri, PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日及 公眾假期 )",
+      "en": "Open Hours:1030-2200(Mon-Fri, PH)"
+    },
+    "phone": "35498730",
+    "phone_display": "3549 8730",
+    "phone_tel": "+85235498730",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3320149,
+      "lng": 114.1892049
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/CSM-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3320149%2C114.1892049",
+    "map_image_local": "assets/maps/data_map_CSM-480x360.PNG"
+  },
+  {
+    "slug": "amoy-plaza-phase-iii",
+    "region": "kln",
+    "name": {
+      "zh": "淘大商場三期",
+      "en": "Amoy Plaza Phase III"
+    },
+    "address": {
+      "zh": "九龍灣淘大商場三期1樓F205-206 & F207-208號舖",
+      "en": "Shop Nos. F205-206 & F207-208, 1/F, Amoy Plaza of Amoy Gardens, Phase III, Kowloon Bay"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "26773823",
+    "phone_display": "2677 3823",
+    "phone_tel": "+85226773823",
+    "facilities": [],
+    "geo": {
+      "lat": 22.324045,
+      "lng": 114.2159102
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/DDD-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.324045%2C114.2159102",
+    "map_image_local": "assets/maps/data_map_DDD-480x360.jpg"
+  },
+  {
+    "slug": "lei-yue-mun-plaza",
+    "region": "kln",
+    "name": {
+      "zh": "鯉魚門廣場",
+      "en": "Lei Yue Mun Plaza"
+    },
+    "address": {
+      "zh": "油塘鯉魚門廣場2樓213 - 218",
+      "en": "Shop Nos. 213 and 218, Lei Yue Mun Plaza , Yau Tong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "24885736",
+    "phone_display": "2488 5736",
+    "phone_tel": "+85224885736",
+    "facilities": [],
+    "geo": {
+      "lat": 22.2965099,
+      "lng": 114.2379779
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/LYM-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.2965099%2C114.2379779",
+    "map_image_local": "assets/maps/data_map_LYM-480x360.jpg"
+  },
+  {
+    "slug": "trend-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "屯門時代廣場",
+      "en": "Trend Plaza"
+    },
+    "address": {
+      "zh": "屯門時代廣場南翼二樓17-20號",
+      "en": "Shop 17-20, L2, SW, Trend Plaza, Tuen Mun"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1000-2200(一至四) 1000-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1000-2200(Mon-Thu) 1000-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "26380346",
+    "phone_display": "2638 0346",
+    "phone_tel": "+85226380346",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3918522,
+      "lng": 113.9763756
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/TRP-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3918522%2C113.9763756",
+    "map_image_local": "assets/maps/data_map_TRP-480x360.jpg"
+  },
+  {
+    "slug": "waldorf-shopping-arcade",
+    "region": "nt",
+    "name": {
+      "zh": "屯門華都商場",
+      "en": "Waldorf Shopping Arcade"
+    },
+    "address": {
+      "zh": "屯門1號華都商場2樓5B1號舖",
+      "en": "Shop 5B1, 2/F., Waldorf Shopping Arcade, Tuen Mun"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1000-2200(一至四) 1000-2230(五) 1000-2230(六) 1000-2200(日) 1100-2200(公眾假期)",
+      "en": "Open Hours:1000-2200(Mon-Thu) 1000-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1100-2200(PH)"
+    },
+    "phone": "28158280",
+    "phone_display": "2815 8280",
+    "phone_tel": "+85228158280",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3918607,
+      "lng": 113.976651
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/121wd2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3918607%2C113.976651",
+    "map_image_local": "assets/maps/data_map_121wd2-480x360.jpg"
+  },
+  {
+    "slug": "leung-king-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "屯門良景廣場",
+      "en": "Leung King Plaza"
+    },
+    "address": {
+      "zh": "屯門良景廣場3樓326-328號舖",
+      "en": "Shop326-328, Level 3, Leung King Plaza, Tuen Mun"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "23248109",
+    "phone_display": "2324 8109",
+    "phone_tel": "+85223248109",
+    "facilities": [],
+    "geo": {
+      "lat": 22.4061924,
+      "lng": 113.96303260000002
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/leungking-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4061924%2C113.96303260000002",
+    "map_image_local": "assets/maps/data_map_leungking-480x360.png"
+  },
+  {
+    "slug": "tuen-mun-v-city",
+    "region": "nt",
+    "name": {
+      "zh": "屯門V City",
+      "en": "Tuen Mun V City"
+    },
+    "address": {
+      "zh": "屯門V City, M-7號舖",
+      "en": "Shop No. M-7 , V City , Tuen Mun"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:30"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2230(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2230(PH)"
+    },
+    "phone": "24879217",
+    "phone_display": "2487 9217",
+    "phone_tel": "+85224879217",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3953878,
+      "lng": 113.9713582
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/145VC-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3953878%2C113.9713582",
+    "map_image_local": "assets/maps/data_map_145VC-480x360.PNG"
+  },
+  {
+    "slug": "fortune-kingswood",
+    "region": "nt",
+    "name": {
+      "zh": "天水圍置富嘉湖二期",
+      "en": "Fortune Kingswood"
+    },
+    "address": {
+      "zh": "天水圍置富嘉湖二期二樓215A,217及 SR3號舖",
+      "en": "Shop Nos. 215A, 217 and SR3, 2/F, Phase 2, Fortune Kingswood, Tin Shui Wai"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "28152711",
+    "phone_display": "2815 2711",
+    "phone_tel": "+85228152711",
+    "facilities": [],
+    "geo": {
+      "lat": 22.457004,
+      "lng": 114.003611
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/FG-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.457004%2C114.003611",
+    "map_image_local": "assets/maps/data_map_FG-480x360.jpg"
+  },
+  {
+    "slug": "tsuen-wan-citywalk",
+    "region": "nt",
+    "name": {
+      "zh": "荃灣荃新天地",
+      "en": "Tsuen Wan Citywalk"
+    },
+    "address": {
+      "zh": "荃灣荃新天地1樓127B-D號舖",
+      "en": "127B-D, 1/F, Citywalk, Tsuen Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "28329835",
+    "phone_display": "2832 9835",
+    "phone_tel": "+85228329835",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3697627,
+      "lng": 114.1136936
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/e79d6990-2fa9-4535-b6ca-b9c06ec15ac4-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3697627%2C114.1136936",
+    "map_image_local": "assets/maps/data_map_e79d6990-2fa9-4535-b6ca-b9c06ec15ac4-480x360.jpg"
+  },
+  {
+    "slug": "tin-shui-wai-t-town",
+    "region": "nt",
+    "name": {
+      "zh": "天水圍 T Town",
+      "en": "Tin Shui Wai T Town"
+    },
+    "address": {
+      "zh": "天水圍天華路33及39號 T Town North 二樓 N233-237號舖",
+      "en": "Shop N233-N237 T TOWN NORTH, TIN SHUI WAI"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1100-2200(日) 1100-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1100-2200(Sun) 1100-2200(PH)"
+    },
+    "phone": "25600558",
+    "phone_display": "2560 0558",
+    "phone_tel": "+85225600558",
+    "facilities": [],
+    "geo": {
+      "lat": 22.4620903,
+      "lng": 113.9969475
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/Ttown-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4620903%2C113.9969475",
+    "map_image_local": "assets/maps/data_map_Ttown-480x360.PNG"
+  },
+  {
+    "slug": "tsuen-wan-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "荃灣廣場",
+      "en": "Tsuen Wan Plaza"
+    },
+    "address": {
+      "zh": "新界荃灣廣場5樓513-516號舖",
+      "en": "Shop Nos. 513-516 on Level 5 of Tsuen Wan Plaza, Tsuen Wan Town Lot No. 326"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200 (一至四) 1100-2230 (五) 1030-2230 (六) 1030-2200 (日)",
+      "en": "Open Hours: 1100-2200 (Mon-Thu) 1100-2230 (Fri) 1030-2230 (Sat) 1030-2200 (Sun)"
+    },
+    "phone": "31651822",
+    "phone_display": "3165 1822",
+    "phone_tel": "+85231651822",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3706773,
+      "lng": 114.110917
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/TWP APP MAP-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3706773%2C114.110917",
+    "map_image_local": "assets/maps/data_map_TWP_APP_MAP-480x360.PNG"
+  },
+  {
+    "slug": "panda-place",
+    "region": "nt",
+    "name": {
+      "zh": "悅來坊商場",
+      "en": "Panda Place"
+    },
+    "address": {
+      "zh": "荃灣悅來坊商場地下G29,30A及30B號舖",
+      "en": "Shop G29, G30A & G30B,G/F, Panda Place, Tsuen Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "28332842",
+    "phone_display": "2833 2842",
+    "phone_tel": "+85228332842",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3688543,
+      "lng": 114.1184711
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/pan-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3688543%2C114.1184711",
+    "map_image_local": "assets/maps/data_map_pan-480x360.jpg"
+  },
+  {
+    "slug": "tsuen-wan-nina-tower-2",
+    "region": "nt",
+    "name": {
+      "zh": "荃灣如心廣場二期",
+      "en": "Tsuen Wan Nina Tower 2"
+    },
+    "address": {
+      "zh": "荃灣如心廣場二期二樓201號舖",
+      "en": "Shop 201, 2/F, Nina Mall 2, Tsuen Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1030-2230(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1030-2230(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "22754115",
+    "phone_display": "2275 4115",
+    "phone_tel": "+85222754115",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3689211,
+      "lng": 114.1105673
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/tw-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3689211%2C114.1105673",
+    "map_image_local": "assets/maps/data_map_tw-480x360.jpg"
+  },
+  {
+    "slug": "d-park",
+    "region": "nt",
+    "name": {
+      "zh": "荃灣愉景新城",
+      "en": "D.Park"
+    },
+    "address": {
+      "zh": "荃灣愉景新城3 樓3001號舖",
+      "en": "Shop 3001, L3, D.PARK, Tsuen Wan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "29400366",
+    "phone_display": "2940 0366",
+    "phone_tel": "+85229400366",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3762823,
+      "lng": 114.1098393
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/DDD-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3762823%2C114.1098393",
+    "map_image_local": "assets/maps/data_map_DDD-480x360.jpg"
+  },
+  {
+    "slug": "metroplaza",
+    "region": "nt",
+    "name": {
+      "zh": "葵芳新都會廣場",
+      "en": "Metroplaza"
+    },
+    "address": {
+      "zh": "葵芳新都會廣場3樓339號舖",
+      "en": "Shop No. 339, Level 3, Metroplaza, Kwai Fong"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "24334428",
+    "phone_display": "2433 4428",
+    "phone_tel": "+85224334428",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3571086,
+      "lng": 114.1265823
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MP2-128-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3571086%2C114.1265823",
+    "map_image_local": "assets/maps/data_map_MP2-128-480x360.png"
+  },
+  {
+    "slug": "maritime-square-2",
+    "region": "nt",
+    "name": {
+      "zh": "青衣城",
+      "en": "Maritime Square 2"
+    },
+    "address": {
+      "zh": "青衣城2期2樓223號舖",
+      "en": "Shop 223, Level 2, Maritime Square 2, Tsing Yi."
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2230(五) 1030-2230(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2230(Fri) 1030-2230(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "24272277",
+    "phone_display": "2427 2277",
+    "phone_tel": "+85224272277",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3592504,
+      "lng": 114.1053756
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MS-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3592504%2C114.1053756",
+    "map_image_local": "assets/maps/data_map_MS-480x360.jpg"
+  },
+  {
+    "slug": "citygate",
+    "region": "nt",
+    "name": {
+      "zh": "東涌東薈城",
+      "en": "Citygate"
+    },
+    "address": {
+      "zh": "東涌東薈城5樓18-20號",
+      "en": "Units 507-508, 5/F, Citygate,Tung Chung"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "日",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1100-2200(一至四) 1100-2200(五) 1030-2200(六) 1030-2200(日) 1030-2200(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "24652944",
+    "phone_display": "2465 2944",
+    "phone_tel": "+85224652944",
+    "facilities": [],
+    "geo": {
+      "lat": 22.289733,
+      "lng": 113.9390998
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/CG2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.289733%2C113.9390998",
+    "map_image_local": "assets/maps/data_map_CG2-480x360.jpg"
+  },
+  {
+    "slug": "wo-che-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "沙田禾輋廣場",
+      "en": "Wo Che Plaza"
+    },
+    "address": {
+      "zh": "沙田禾輋廣場R1號舖",
+      "en": "Shop No. R1,Ground Floor, Wo Che Plaza, Shatin"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "12:00",
+          "close": "21:00"
+        },
+        {
+          "days": "五",
+          "open": "12:00",
+          "close": "21:00"
+        },
+        {
+          "days": "六",
+          "open": "11:00",
+          "close": "21:30"
+        },
+        {
+          "days": "日",
+          "open": "11:00",
+          "close": "21:30"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "21:30"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sun",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1200-2100(一至四) 1200-2100(五) 1100-2130(六) 1100-2130(日) 1100-2130(公眾假期)",
+      "en": "Open Hours:1100-2200(Mon-Thu) 1100-2200(Fri) 1030-2200(Sat) 1030-2200(Sun) 1030-2200(PH)"
+    },
+    "phone": "24460908",
+    "phone_display": "2446 0908",
+    "phone_tel": "+85224460908",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.3881686,
+      "lng": 114.1948267
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/WC-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3881686%2C114.1948267",
+    "map_image_local": "assets/maps/data_map_WC-480x360.jpg"
+  },
+  {
+    "slug": "sha-tin-new-town-plaza",
+    "region": "nt",
+    "name": {
+      "zh": "沙田新城巿廣場",
+      "en": "Sha Tin New Town Plaza"
+    },
+    "address": {
+      "zh": "新界沙田新城巿廣場第三期 1樓 A119A 號舖",
+      "en": "Shop No. A119A on Level 1 of the Commercial Accommodation of the development at New Town Plaza (Phase III), Shatin, NT"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日)",
+      "en": "Open Hours:1030-2200(Mon-Sun)"
+    },
+    "phone": "35211630",
+    "phone_display": "3521 1630",
+    "phone_tel": "+85235211630",
+    "facilities": [],
+    "geo": {
+      "lat": 22.3817627,
+      "lng": 114.1860569
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/NTP-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.3817627%2C114.1860569",
+    "map_image_local": "assets/maps/data_map_NTP-480x360.PNG"
+  },
+  {
+    "slug": "fu-shin-estate",
+    "region": "nt",
+    "name": {
+      "zh": "大埔富善邨商場",
+      "en": "Fu Shin Estate"
+    },
+    "address": {
+      "zh": "大埔富善邨商場地下GM01A & GM01B",
+      "en": "GM01A&B, Ground Floor, Fu Shin Shopping Centre, Tai Po"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1030-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1030-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "26498907",
+    "phone_display": "2649 8907",
+    "phone_tel": "+85226498907",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.453942,
+      "lng": 114.174515
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/fushin-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.453942%2C114.174515",
+    "map_image_local": "assets/maps/data_map_fushin-480x360.png"
+  },
+  {
+    "slug": "tai-po-mega-mall",
+    "region": "nt",
+    "name": {
+      "zh": "大埔超級城",
+      "en": "Tai Po Mega Mall"
+    },
+    "address": {
+      "zh": "大埔超級城E區地下316-318號",
+      "en": "Shop Nos.316-318, Level 1, Zone E of Tai Po Mega Mall, Tai Po Town Lot No. 15, Tai Po"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1100-2200(日) 1100-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1100-2200(Sun) 1100-2200(PH)"
+    },
+    "phone": "24247790",
+    "phone_display": "2424 7790",
+    "phone_tel": "+85224247790",
+    "facilities": [],
+    "geo": {
+      "lat": 22.4526127,
+      "lng": 114.1679333
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/mm2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4526127%2C114.1679333",
+    "map_image_local": "assets/maps/data_map_mm2-480x360.jpg"
+  },
+  {
+    "slug": "fanling-centre",
+    "region": "nt",
+    "name": {
+      "zh": "粉嶺中心",
+      "en": "Fanling Centre"
+    },
+    "address": {
+      "zh": "粉嶺中心地下143-144號舖",
+      "en": "Shop No. 143-144,G/F, Fanling Centre, Fanling"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "24870066",
+    "phone_display": "2487 0066",
+    "phone_tel": "+85224870066",
+    "facilities": [],
+    "geo": {
+      "lat": 22.4901015,
+      "lng": 114.1398881
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/FLC2-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4901015%2C114.1398881",
+    "map_image_local": "assets/maps/data_map_FLC2-480x360.jpg"
+  },
+  {
+    "slug": "sheung-shui-town-centre",
+    "region": "nt",
+    "name": {
+      "zh": "上水名都商場",
+      "en": "Sheung Shui Town Centre"
+    },
+    "address": {
+      "zh": "上水名都商場2樓31A-31B號舖",
+      "en": "Shop No. 31A and 31B, Level 2, Sheung Shui Town Centre, Sheung Shui"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:30"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "10:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "10:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2230(五) 1000-2230(六) 1000-2200(日) 1000-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2230(Fri) 1000-2230(Sat) 1000-2200(Sun) 1000-2200(PH)"
+    },
+    "phone": "26716215",
+    "phone_display": "2671 6215",
+    "phone_tel": "+85226716215",
+    "facilities": [],
+    "geo": {
+      "lat": 22.501213,
+      "lng": 114.131665
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/sheungshui-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.501213%2C114.131665",
+    "map_image_local": "assets/maps/data_map_sheungshui-480x360.png"
+  },
+  {
+    "slug": "landmark-north",
+    "region": "nt",
+    "name": {
+      "zh": "上水廣場",
+      "en": "Landmark North"
+    },
+    "address": {
+      "zh": "上水廣場4樓403A 及 403B 號舖",
+      "en": "Shop Nos. 403A & 403B on Level 4, Landmark North, No. 39 Lung Sum Avenue, Shek Wu Hui, Sheung Shui"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日及公眾假期",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Sun, PH",
+          "open": "10:30",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至日及公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Sun, PH)"
+    },
+    "phone": "37021739",
+    "phone_display": "3702 1739",
+    "phone_tel": "+85237021739",
+    "facilities": [],
+    "geo": {
+      "lat": 22.5025763,
+      "lng": 114.1273577
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/lan-480x360.PNG",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.5025763%2C114.1273577",
+    "map_image_local": "assets/maps/data_map_lan-480x360.PNG"
+  },
+  {
+    "slug": "sai-sha-go-park",
+    "region": "nt",
+    "name": {
+      "zh": "西貢西沙GO PARK",
+      "en": "Sai Sha GO PARK"
+    },
+    "address": {
+      "zh": "西貢西沙海映路9號Go Park 1樓118C號舖",
+      "en": "Shop No. 118C, Level 1, Go Park, 9 Hoi Ying Road, Sai Sha, Sa Kung"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至日",
+          "open": "11:30",
+          "close": "20:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Fri",
+          "open": "11:30",
+          "close": "20:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間: 1130-2000 (一至日)",
+      "en": "Open Hours: 1130-2000(Mon-Fri)"
+    },
+    "phone": "23613933",
+    "phone_display": "2361 3933",
+    "phone_tel": "+85223613933",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.4283595,
+      "lng": 114.2620161
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/GO-480x360.png",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4283595%2C114.2620161",
+    "map_image_local": "assets/maps/data_map_GO-480x360.png"
+  },
+  {
+    "slug": "mostown-phase-5",
+    "region": "nt",
+    "name": {
+      "zh": "馬鞍山新港城中心",
+      "en": "MOSTown (Phase 5)"
+    },
+    "address": {
+      "zh": "馬鞍山新港城中心5期 L2 2715-23號",
+      "en": "Shop 2715-23, Level 2, MOSTown(Phase 5), Ma On Shan"
+    },
+    "hours": {
+      "zh": [
+        {
+          "days": "一至四",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "五",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "六",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "日",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "公眾假期",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ],
+      "en": [
+        {
+          "days": "Mon-Thu",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Fri",
+          "open": "10:30",
+          "close": "22:00"
+        },
+        {
+          "days": "Sat",
+          "open": "10:00",
+          "close": "22:30"
+        },
+        {
+          "days": "Sun",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "days": "PH",
+          "open": "11:00",
+          "close": "22:00"
+        }
+      ]
+    },
+    "hours_raw": {
+      "zh": "營業時間:1030-2200(一至四) 1030-2200(五) 1000-2230(六) 1100-2200(日) 1100-2200(公眾假期)",
+      "en": "Open Hours:1030-2200(Mon-Thu) 1030-2200(Fri) 1000-2230(Sat) 1100-2200(Sun) 1100-2200(PH)"
+    },
+    "phone": "23335382",
+    "phone_display": "2333 5382",
+    "phone_tel": "+85223335382",
+    "facilities": [
+      "maze",
+      "party"
+    ],
+    "geo": {
+      "lat": 22.4237038,
+      "lng": 114.229948
+    },
+    "map_image": "https://www.jumpingym.com/image/cache/data/map/MT-480x360.jpg",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=22.4237038%2C114.229948",
+    "map_image_local": "assets/maps/data_map_MT-480x360.jpg"
+  }
+]
